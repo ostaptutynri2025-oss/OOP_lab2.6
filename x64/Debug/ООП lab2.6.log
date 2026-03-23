@@ -1,0 +1,5 @@
+﻿  Solution.cpp
+C:\Users\Dell\source\repos\ООП lab2.6\ООП lab2.6\Solution.cpp(47,74): warning C4566: character represented by universal-character-name '\u00B3' cannot be represented in the current code page (1251)
+  main.cpp
+  Generating Code...
+  ООП lab2.6.vcxproj -> C:\Users\Dell\source\repos\ООП lab2.6\x64\Debug\ООП lab2.6.exe
